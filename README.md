@@ -41,8 +41,8 @@ The application covers a wide range of partner attributes, grouped into the foll
 No installation is required. Simply clone the repository and open the `index.html` file in a web browser.
 
 ```bash
-git clone https://github.com/yourusername/partner-preferences.git
-cd partner-preferences
+git clone https://github.com/mrconter1/PartnerPreferences.git
+cd PartnerPreferences
 open index.html
 ```
 
